@@ -2,7 +2,7 @@ module jevbroker
 
 go 1.26.12
 
-require github.com/modelcontextprotocol/go-sdk v1.7.0
+require github.com/modelcontextprotocol/go-sdk v1.9.1
 
 require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
